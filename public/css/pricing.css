@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;700&display=swap');
+body {
+  /* background-image: linear-gradient(180deg, #eee, #fff 100px, #fff); */
+  font-family: 'Roboto', sans-serif;
+}
+
+.container {
+  max-width: 960px;
+}
+
+.pricing-header {
+  max-width: 700px;
+}
